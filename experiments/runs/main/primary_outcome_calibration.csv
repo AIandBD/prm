@@ -1,0 +1,4 @@
+prm,evaluator,questions,candidates,brier,brier_ci95_low,brier_ci95_high,ece,ece_ci95_low,ece_ci95_high,bootstrap_repetitions,bootstrap_seed,question_order,calibration_target
+Llama_PRM800K,legacy,500,128000,0.27343475175245313,0.2560989287284805,0.29102848876483683,0.27945605295343356,0.25749982163296564,0.3019798862273285,2000,261103,sorted question_id,candidate final-answer correctness; not human step validity
+Skywork-o1-Open-PRM-Qwen-2.5-7B,legacy,500,128000,0.11452035998426015,0.10430537060531689,0.12571061271740452,0.03822992500466364,0.025215365716043384,0.0551902755480762,2000,261103,sorted question_id,candidate final-answer correctness; not human step validity
+Llama_minus_Skywork7B,legacy,500,128000,0.158914391768193,0.14196024836133178,0.1761378613922367,0.2412261279487699,0.20645948626482677,0.2736606214679589,2000,261103,sorted question_id,paired candidate final-answer calibration difference

@@ -1,0 +1,1 @@
+generator,benchmark,comparison,controlled_group,prm_a,prm_b,aggregate_a,aggregate_b,strategy_a,strategy_b,domain_a,domain_b,n,evaluator,paired_questions,accuracy_a,accuracy_b,difference,ci95_low,ci95_high,discordant_questions,wins_a,mcnemar_exact_p

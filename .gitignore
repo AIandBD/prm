@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+models/
+candidate_archives/
+raw_runs/
+*.zip
+*.tar.zst
+experiments/runs/**/*.json
+experiments/runs/**/*.jsonl
+experiments/runs/**/*.gz
+experiments/runs/**/*.npz
+*.partial
